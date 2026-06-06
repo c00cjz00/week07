@@ -1,0 +1,54 @@
+[
+  {
+    "id": "trip-1",
+    "title": "京都古都漫步與抹茶巡禮",
+    "destination": "日本京都",
+    "startDate": "2026-04-10",
+    "endDate": "2026-04-14",
+    "rating": 5,
+    "cost": 42000,
+    "category": "文化",
+    "coverImage": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80",
+    "notes": "穿著和服走在清水寺與祇園的街道上，彷彿穿越了時空。宇治的抹茶冰淇淋是此行最深刻的美味！還在哲学之道看到了美麗的晚櫻。",
+    "createdAt": "2026-04-15T08:30:00.000Z"
+  },
+  {
+    "id": "trip-2",
+    "title": "花蓮太魯閣大自然冒險",
+    "destination": "台灣花蓮",
+    "startDate": "2026-05-01",
+    "endDate": "2026-05-03",
+    "rating": 4,
+    "cost": 8500,
+    "category": "冒險",
+    "coverImage": "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?auto=format&fit=crop&w=800&q=80",
+    "notes": "體驗了太魯閣的壯麗峭壁與砂卡礑步道，碧綠的溪水非常療癒。雖然走完腳有點酸，但風景絕對值得！晚餐在東大門夜市大快朵頤。",
+    "createdAt": "2026-05-04T12:00:00.000Z"
+  },
+  {
+    "id": "trip-3",
+    "title": "巴黎左岸咖啡與藝術之旅",
+    "destination": "法國巴黎",
+    "startDate": "2026-05-20",
+    "endDate": "2026-05-25",
+    "rating": 5,
+    "cost": 68000,
+    "category": "放鬆",
+    "coverImage": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80",
+    "notes": "在羅浮宮親眼見到蒙娜麗莎，下午在塞納河畔漫步，隨便挑一家左岸咖啡館坐下來，喝著拿鐵看著窗外的巴黎日常，浪漫至極。",
+    "createdAt": "2026-05-26T14:45:00.000Z"
+  },
+  {
+    "id": "trip-1780711394774",
+    "title": "aaa",
+    "destination": "aaa",
+    "startDate": "2026-06-11",
+    "endDate": "2026-06-12",
+    "rating": 5,
+    "cost": 111,
+    "category": "放鬆",
+    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "notes": "",
+    "createdAt": "2026-06-06T02:03:14.774Z"
+  }
+]
